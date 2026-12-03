@@ -10,7 +10,10 @@ Open the [Leadership View](https://airtable.com/app2xsYDVihXlvvjU/paglMJl3nLAd0o
 
 The page is read-only. Nothing can be changed there, so you cannot break anything by exploring it.
 
-<span class="screenshot-placeholder">Screenshot to add: the Leadership View, showing Needs attention and Portfolio against target</span>
+<figure markdown="span">
+  ![The top of the Leadership View](../assets/leadership-view-top.png)
+  <figcaption>The top of the Leadership View: the test-data label, the switch and filters, Needs attention and Portfolio against target.</figcaption>
+</figure>
 
 ## Which gatherings are shown
 
@@ -32,6 +35,8 @@ Richard Branson engagements, third-party events and private bookings are not sho
 | Speaker recruitment | Speakers for the gatherings shown, by stage. |
 | Calendar of gatherings | The next 18 months by start date. |
 | Email calendar | A month view of planned and sent emails for the gatherings shown. |
+
+Under the four portfolio measures is a row of six totals for the gatherings shown: guests confirmed, guest due diligence outstanding, speaker due diligence outstanding, overdue tasks, open milestones and projected income weighted by likelihood.
 
 ## Start with Needs attention
 

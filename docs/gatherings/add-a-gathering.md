@@ -6,11 +6,11 @@ last_updated: 2026-12-03
 
 # How do I add a gathering?
 
-On the [Gatherings page](https://airtable.com/app2xsYDVihXlvvjU/pagCdsslXBAPPAjTC), use the button that opens the **Add Event** form. Only the title and the event type are required; you can add dates and people later.
+On the [Gatherings page](https://airtable.com/app2xsYDVihXlvvjU/pagCdsslXBAPPAjTC), select **Add event** at the top right. It opens the Add Event form. Only the title and the event type are required; you can add dates and people later.
 
 ## Before you start
 
-Check that the event is not already listed. Look in the **No date yet** and **Past** tabs as well as **Upcoming**. See [find a gathering](find-a-gathering.md).
+Check that the event is not already listed. Look in the **All events** tab, which lists every event whatever its date. See [find a gathering](find-a-gathering.md).
 
 ## Fill in the form
 

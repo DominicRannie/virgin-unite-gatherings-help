@@ -8,7 +8,10 @@ last_updated: 2026-12-03
 
 Open the [Gatherings page](https://airtable.com/app2xsYDVihXlvvjU/pagCdsslXBAPPAjTC), choose a tab, and open the row you want.
 
-<span class="screenshot-placeholder">Screenshot to add: the Gatherings page with the Upcoming tab open</span>
+<figure markdown="span">
+  ![The Gatherings page with the Upcoming tab open](../assets/gatherings-upcoming.png)
+  <figcaption>The Gatherings page with the Upcoming tab open. Events are grouped by year and coloured by status.</figcaption>
+</figure>
 
 ## What the page shows
 
@@ -24,8 +27,9 @@ The tabs across the top each show a ready-made selection.
 | My gatherings | Events where you are the event lead, co-lead or scoping lead |
 | No date yet | Events with no start date |
 | Past | Events that have already started |
+| All events | Every event, whatever its date |
 
-An event with no start date appears only under **No date yet**, not under **Upcoming**. For example, a gathering proposed for 2028 with no dates agreed is listed under **No date yet**, in the 2028 group, because its planned year is 2028.
+An event with no start date appears under **No date yet**, not under **Upcoming**. For example, a gathering proposed for 2028 with no dates agreed is listed under **No date yet**, in the 2028 group, because its planned year is 2028.
 
 ## Open the full page
 
@@ -33,6 +37,6 @@ Select a row to open the event page. It shows everything about that event in one
 
 ## If the gathering is not there
 
-Check the **No date yet** and **Past** tabs before you add it. If it is not in any tab, see [add a gathering](add-a-gathering.md).
+Check the **All events** tab before you add it. If it is not there, see [add a gathering](add-a-gathering.md).
 
 <p class="last-updated">Last updated 2026-12-03</p>

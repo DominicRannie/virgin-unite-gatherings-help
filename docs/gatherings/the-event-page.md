@@ -8,9 +8,14 @@ last_updated: 2026-12-03
 
 The event page shows everything about one event: its details, its targets, its progress and every record linked to it. You open it by selecting a row on the [Gatherings page](https://airtable.com/app2xsYDVihXlvvjU/pagCdsslXBAPPAjTC).
 
-<span class="screenshot-placeholder">Screenshot to add: the event page for a gathering, showing the Overview and Progress sections</span>
+<figure markdown="span">
+  ![The event page, showing the Overview and Progress sections](../assets/event-page-overview-progress.png)
+  <figcaption>The event page for a third-party event, with the Overview and Progress sections open.</figcaption>
+</figure>
 
 ## The sections, top to bottom
+
+The tabs under the title jump to each section. You can also close a section you are not using and open it again later.
 
 | Section | What it holds |
 |---------|---------------|

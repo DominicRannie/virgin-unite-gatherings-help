@@ -8,7 +8,10 @@ last_updated: 2026-12-03
 
 Open the [Comms Calendar page](https://airtable.com/app2xsYDVihXlvvjU/paggiXXnO5Z10vrPC). It shows every email on a month view, placed on its send date and coloured by its status.
 
-<span class="screenshot-placeholder">Screenshot to add: the Comms Calendar for one month, with emails coloured by status</span>
+<figure markdown="span">
+  ![The Comms Calendar showing one month of emails](../assets/comms-calendar-month.png)
+  <figcaption>The Comms Calendar for November 2026. Each email sits on its send date, and its colour shows its status.</figcaption>
+</figure>
 
 ## What it is for
 
@@ -30,7 +33,7 @@ Select an email on the calendar to open its page. From there you can change its 
 
 ## Add an email
 
-Emails are added from the [Communications page](https://airtable.com/app2xsYDVihXlvvjU/pagCnkhFnnB71b7cE). An email appears on the calendar as soon as it has a send date.
+Select **Add email** at the top right of the calendar. It opens the Add Email form; see [plan an email](plan-an-email.md) for what to enter. You can also add an email from the [Communications page](https://airtable.com/app2xsYDVihXlvvjU/pagCnkhFnnB71b7cE). An email appears on the calendar as soon as it has a send date.
 
 ## The leadership team sees these too
 

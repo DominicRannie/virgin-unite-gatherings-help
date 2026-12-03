@@ -16,20 +16,21 @@ First pass written 2026-12-03 from the live base (`app2xsYDVihXlvvjU`), read thr
 
 ## 3. Screenshots
 
-Four placeholders, each a dashed box in the page:
+First set added 2026-12-03 as draft images:
 
-- [ ] `gatherings/find-a-gathering.md`: the Gatherings page with the Upcoming tab open
-- [ ] `gatherings/the-event-page.md`: the event page, Overview and Progress sections
-- [ ] `communications/comms-calendar.md`: the Comms Calendar for one month
-- [ ] `leadership-dashboard/read-the-leadership-view.md`: Needs attention and Portfolio against target
+- [x] `gatherings/find-a-gathering.md`: the Gatherings page with the Upcoming tab open
+- [x] `gatherings/the-event-page.md`: the event page, Overview and Progress sections
+- [x] `communications/comms-calendar.md`: the Comms Calendar for one month
+- [x] `leadership-dashboard/read-the-leadership-view.md`: Needs attention and Portfolio against target
 
-Use a gathering without Sandbox figures, and no guest names.
+- [ ] Retake all four with live data and mask anything sensitive. The Gatherings image shows event names, some of them the names of people; the Leadership View image shows gathering and partner names and Sandbox figures; the Comms Calendar image shows email working titles. The repository is public and keeps earlier versions of an image in its history.
 
 ## 4. Statements tied to the base
 
 Each of these is a claim a reader will act on. Check on screen before launch, and re-check when the base changes.
 
 - [ ] **Add buttons.** Pages say "use the button that opens the Add … form" for Event, Task, Milestone, Update, Email, Guest, Idea, Content Idea, Location, Venue, Team Member, Event Type. The forms exist as embedded forms; the buttons could not be read through the MCP.
+- [ ] **All events tab.** `gatherings/find-a-gathering.md` and `gatherings/add-a-gathering.md` describe a fifth tab, All events, as listing every event. It is in the screenshot of 2026-12-03; the page layout read through the MCP the same day still returns four tabs, so its filter was not read.
 - [ ] **No add form for Speakers or Partners.** `gatherings/speakers.md` and `gatherings/partners.md` say there is none yet.
 - [ ] **Needs Attention against Blocked.** `gatherings/milestones.md` says a Blocked milestone flags the gathering in the Leadership View, and that the Needs Attention tick only lists the milestone on the Milestones page's own tab. That is what the Leadership View source does (`leadership-view.tsx`, the `blocked` filter). The Milestones page description in the base says the tick flags a milestone to leadership.
 - [ ] **Mirrored fields.** `gatherings/speakers.md` lists the fields the hourly copies overwrite: for Disrupting For Good 2027 name, priority, stage and tags; for Peacebuilders 2027 name and priority only. Read from `Mirror D4G Speakers` and `Mirror PB Speakers` on 2026-12-03. Partner rows are described as "do not edit here" without a field list.

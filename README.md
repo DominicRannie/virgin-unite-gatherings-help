@@ -36,13 +36,16 @@ The help site for the Virgin Unite Gathering Project Management base in Airtable
 
 ## Add a screenshot
 
-Save the image in `docs/assets/`. Replace the dashed placeholder in the page with the image and a one-line caption:
+Save the image in `docs/assets/`, then add it to the page with a one-line caption:
 
 ```markdown
-![The Gatherings page with the Upcoming tab open](../assets/gatherings-upcoming.png)
+<figure markdown="span">
+  ![The Gatherings page with the Upcoming tab open](../assets/gatherings-upcoming.png)
+  <figcaption>The Gatherings page with the Upcoming tab open. Events are grouped by year and coloured by status.</figcaption>
+</figure>
 ```
 
-Every image needs a caption that says what it shows.
+Every image needs a caption that says what it shows. To replace an image, save the new one under the same file name. Check an image for names and figures that should not be public before committing it: the repository and its history are public.
 
 ## Preview on your own computer
 
