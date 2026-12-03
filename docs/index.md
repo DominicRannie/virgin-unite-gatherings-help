@@ -1,5 +1,5 @@
 ---
-title: Gathering Project Management Help
+title: Home
 description: How to use the Airtable system that Virgin Unite uses to plan and track its gatherings.
 last_updated: 2026-12-03
 ---

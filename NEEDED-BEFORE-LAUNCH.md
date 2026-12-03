@@ -61,5 +61,5 @@ The Coming soon pages say what each part "will" do. Those sentences come from th
 
 - [x] `mkdocs.yml` and `.github/workflows/deploy.yml` moved into place by hand (seen 2026-12-03).
 - [ ] Check the action versions in `.github/workflows/deploy.yml` against the current majors. They are the ones recorded in the vault process on 2026-10-23 (`checkout@v7`, `setup-python@v7`, `upload-pages-artifact@v5`, `deploy-pages@v5`) and could not be re-checked from the build session.
-- [ ] Create the repository, set **Settings → Pages → Source** to GitHub Actions, then set `site_url` in `mkdocs.yml`.
+- [x] Repository created, Pages source set to GitHub Actions, `site_url` set. Live 2026-12-03 at https://dominicrannie.github.io/virgin-unite-gatherings-help/.
 - [ ] Add "update the help site" to the Virgin Unite change checklist.
