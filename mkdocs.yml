@@ -1,0 +1,94 @@
+site_name: Gathering Project Management Help
+site_description: How to use the Airtable system that Virgin Unite uses to plan and track its gatherings.
+site_url: https://dominicrannie.github.io/virgin-unite-gatherings-help/
+copyright: Help pages for the Virgin Unite Gathering Project Management base.
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - search.suggest
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+extra_css:
+  - stylesheets/extra.css
+
+# Pages with `status: coming-soon` in their top block get a marker in the navigation.
+extra:
+  status:
+    coming-soon: Coming soon
+
+# The nav is the table of contents. One line per page.
+nav:
+  - Home: index.md
+  - Start here:
+      - What this system does: start-here/what-this-system-does.md
+      - The three interfaces: start-here/the-three-interfaces.md
+      - Words we use: start-here/words-we-use.md
+      - Quick links: start-here/quick-links.md
+      - Getting help: start-here/getting-help.md
+  - Gatherings:
+      - Find a gathering: gatherings/find-a-gathering.md
+      - Add a gathering: gatherings/add-a-gathering.md
+      - Read and update the event page: gatherings/the-event-page.md
+      - Enter targets and actuals: gatherings/targets-and-actuals.md
+      - Track milestones: gatherings/milestones.md
+      - Manage tasks: gatherings/tasks.md
+      - Write a monthly update: gatherings/monthly-updates.md
+      - Track speakers: gatherings/speakers.md
+      - Track partners: gatherings/partners.md
+      - Keep a guest list: gatherings/guest-list.md
+      - Log an idea: gatherings/ideas.md
+  - Communications:
+      - Plan an email: communications/plan-an-email.md
+      - Use the comms calendar: communications/comms-calendar.md
+      - Save a content idea: communications/content-ideas.md
+  - Leadership dashboard:
+      - Read the Leadership View: leadership-dashboard/read-the-leadership-view.md
+      - How ratings are worked out: leadership-dashboard/how-ratings-are-worked-out.md
+      - Where the figures come from: leadership-dashboard/where-the-figures-come-from.md
+  - Admin:
+      - Event types: admin/event-types.md
+      - Venues and locations: admin/venues-and-locations.md
+      - Team: admin/team.md
+      - Fix gaps with Data Health: admin/data-health.md
+      - What runs in the background: admin/what-runs-in-the-background.md
+  - Coming soon:
+      - coming-soon/index.md
+      - Live Salesforce figures: coming-soon/live-salesforce-figures.md
+      - People and organisations: coming-soon/people-and-organisations.md
+      - Standard tasks and emails: coming-soon/standard-tasks-and-emails.md
+      - Series: coming-soon/series.md
+      - Room and donation ratings: coming-soon/room-and-donation-ratings.md
+      - D4G and Peacebuilders move in: coming-soon/d4g-and-peacebuilders-move-in.md
